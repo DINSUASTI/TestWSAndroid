@@ -74,7 +74,7 @@ fun WebServiceScreen(modifier: Modifier = Modifier) {
         Spacer(modifier = Modifier.height(16.dp))
         Button(onClick = {
             scope.launch {
-                responseText = "Consultando..."
+                responseText = "Consultando...."
                 try {
                     val response = RetrofitClient.instance.getMessage()
                     responseText = response
